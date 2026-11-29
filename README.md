@@ -23,7 +23,7 @@ Masters Compass puts it all in one place and always tells you the single next th
 | **Every rupee tracked** | Tuition, housing and living costs in any currency, converted to INR, with loan EMI and proof-of-funds calculators. |
 | **Visa and move** | Country-specific visa checklists (US, UK, Germany and more) that unlock fully once you accept an offer. |
 | **Synced to your account** | Google sign-in, with your workspace saved to Firestore so it works on phone and laptop. |
-| **Five themes** | Midnight, Pirate Compass, Nature, Toy Bricks and Pixel Space, each in light and dark. |
+| **Five themes** | Ink, Pirate Compass, Nature, Toy Bricks and Pixel Space, each in light and dark. |
 
 <table>
   <tr>
